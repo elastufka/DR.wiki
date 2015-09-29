@@ -40,24 +40,32 @@ or
 
     execfile('mypre_imaging.py') 
 
-The user will have to enter: 
-#       Project type (Imaging/Manual)
-#       lustre username or directory to create Reduce_XXXX directory in (ex. ela
-stufk or /lustre/naasc/elastufk/Imaging)
-#       Paragraph form the SCOPS ticket describing project 
-#	ex:
-#	Project: 2013.1.00099.S
-#	GOUS: uid://A001/X122/X45
-#	MOUS: uid://A001/X122/X46
-#	SBName: NGC253_a_06_TE
-#	SBuid: uid://A001/X122/X33
-#	ASDMs: uid://A002/X98124f/X478d
-#
-# 	pipeline version to source (ex. /lustre/naasc/pipeline/pipeline_env_r316
-67_casa422_30986.sh)
-# 	location and name of the OT file (ex. /lustre/naasc/elastufk/2013.1.0009
+You will be prompted to enter: 
+* Project type (Imaging/Manual)
+* lustre username or directory to create Reduce_XXXX directory in (ex. elastufk or /lustre/naasc/elastufk/Imaging)
+* Paragraph form the SCOPS ticket describing project 
+	ex:
+	Project: 2013.1.00099.S
+	GOUS: uid://A001/X122/X45
+	MOUS: uid://A001/X122/X46
+	SBName: NGC253_a_06_TE
+	SBuid: uid://A001/X122/X33
+	ASDMs: uid://A002/X98124f/X478d
+
+* location and name of the OT file (ex. /lustre/naasc/elastufk/2013.1.0009
 9.S_v2.aot)
 
+For an imaging project, the following will be produced:
+* Directory structure and all the data that belong there
+* Pipeline-calibrated measurement set(s)
+* README.header.txt file with most of the header fields filled out
+* A custom imaging script in the calibrated/ directory
+
+For a manual reduction, the following will be produced:
+* Directory structure and all the data that belong there
+* Calibration scripts for each ms
+* README.header.txt file with most of the header fields filled out
+* Optional [not yet implemented] single run-through of the generated scripts and pdf of the visibilities
 
 ### Running the script generator:
 
