@@ -95,3 +95,16 @@ After running successfully (hopefully!), Python will output:
 
 Open up the script and let me know if anything needs to be fixed or was generated incorrectly!
 
+## Recreating weblog plots
+
+This is especially useful if you're doing a manual calibration. Must have the *.ms.split.cal file in the current working directory.
+
+This script is run in CASA. CASA 4.4 has a bug where the plots will hang, so use a different version. 4.3.1, 4.2.2, and any 4.5 version work just fine.
+
+type:
+
+    execfile('checkvis.py')
+
+(this may have to be in the same directory - how to get around that?)
+
+You will be prompted to choose which plots to make.
