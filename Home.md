@@ -45,11 +45,17 @@ You will be prompted to enter:
 * lustre username or directory to create Reduce_XXXX directory in (ex. elastufk or /lustre/naasc/elastufk/Imaging)
 * Paragraph form the SCOPS ticket describing project 
 	ex:
+
 	Project: 2013.1.00099.S
+
 	GOUS: uid://A001/X122/X45
+
 	MOUS: uid://A001/X122/X46
+
 	SBName: NGC253_a_06_TE
+
 	SBuid: uid://A001/X122/X33
+
 	ASDMs: uid://A002/X98124f/X478d
 
 * location and name of the OT file (ex. /lustre/naasc/elastufk/2013.1.0009
