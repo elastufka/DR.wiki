@@ -26,7 +26,40 @@ For programs that run in CASA, add these lines to your init.py:
 
 ## How to Use:
 
-### Running the script generator by itself:
+### Pre imaging workflow:
+
+This takes care of all the directory setup, getting ASDMs, running the pipeline, etc that is described in [Cycle2ImagingWorkflow](https://safe.nrao.edu/wiki/bin/view/ALMA/NAASC/Cycle2ImagingWorkflow). It can be used for both imaging assignments and manual calibrations.
+
+Start python or ipython
+
+type: 
+
+    mp.main()
+
+or 
+
+    execfile('mypre_imaging.py') 
+
+The user will have to enter: 
+#       Project type (Imaging/Manual)
+#       lustre username or directory to create Reduce_XXXX directory in (ex. ela
+stufk or /lustre/naasc/elastufk/Imaging)
+#       Paragraph form the SCOPS ticket describing project 
+#	ex:
+#	Project: 2013.1.00099.S
+#	GOUS: uid://A001/X122/X45
+#	MOUS: uid://A001/X122/X46
+#	SBName: NGC253_a_06_TE
+#	SBuid: uid://A001/X122/X33
+#	ASDMs: uid://A002/X98124f/X478d
+#
+# 	pipeline version to source (ex. /lustre/naasc/pipeline/pipeline_env_r316
+67_casa422_30986.sh)
+# 	location and name of the OT file (ex. /lustre/naasc/elastufk/2013.1.0009
+9.S_v2.aot)
+
+
+### Running the script generator:
 
 Start python or ipython
 
