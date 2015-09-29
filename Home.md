@@ -9,13 +9,24 @@ Welcome to the DR wiki!
    * Script generator
    * Recreate weblog plots
 
-## Python Setup:
+### Python Setup:
 
 (Bash) Open your .profile.personal and add this line:
 
     export PYTHONPATH=${PYTHONPATH}:/users/elastufk/Documents/Python/DR
 
-## Running the script generator by itself:
+For programs that run in CASA, add these lines to your init.py:
+
+    sys.path.append("/users/elastufk/Documents/Python/DR/")
+    import script_generator as sg
+    import mypre_imaging as mp
+    import checkvis
+
+### List of programs:
+
+## How to Use:
+
+### Running the script generator by itself:
 
 Start python or ipython
 
