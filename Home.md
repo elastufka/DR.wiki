@@ -13,7 +13,7 @@ Welcome to the DR wiki!
 
 (Bash) Open your .profile.personal and add this line:
 
-    export PYTHONPATH=${PYTHONPATH}:/users/elastufk/Documents/Python/DR
+    export PYTHONPATH=${PYTHONPATH}:/users/elastufk/Documents/Python/
 
 For programs that run in CASA, add these lines to your init.py:
 
