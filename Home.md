@@ -82,7 +82,9 @@ type:
     import script_generator as sg
     sg.generate('SB_Name')
 
-The SB name should be exactly as it appears on your SCOPS or NADR ticket. The script will search for your data directory structure beginning in the present working directory. Optional arguments include the reduction directory, eg sg.generate('NGC6357__a_03_7M','/lustre/naasc/elastufk/Reduce_00001') . The directory is the top level of where your ms's are stored - for imaging, the folder above sg_ouss_id/ and for manual calibration, the folder above Imaging/ , Combination/, and Calibrated_XXX . If you want to turn off the comments to the data reducer, use sg.generate('NGC6357__a_03_7M','/lustre/naasc/elastufk/Reduce_00001', comments= False)
+The SB name should be exactly as it appears on your SCOPS or NADR ticket. The script will search for your data directory structure beginning in the present working directory. Optional arguments include the reduction directory, eg sg.generate('NGC6357__a_03_7M','/lustre/naasc/elastufk/Reduce_00001') . The directory is the top level of where your ms's are stored - for imaging, the folder above sg_ouss_id/ and for manual calibration, the folder above Imaging/ , Combination/, and Calibrated_XXX . If you want to turn off the comments to the data reducer, use 
+
+    sg.generate('NGC6357__a_03_7M','/lustre/naasc/elastufk/Reduce_00001', comments= False)
 
 If the ALMA OT file (ex. 2013.1.00001.S_v1.aot) is not in the project directory (ex. Reduce_00001), you will be prompted to enter the complete path and file name of the .aot file. 
 
