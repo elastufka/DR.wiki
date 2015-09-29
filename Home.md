@@ -103,10 +103,10 @@ This is especially useful if you're doing a manual calibration. Must have the *.
 
 This script is run in CASA. CASA 4.4 has a bug where the plots will hang, so use a different version. 4.3.1, 4.2.2, and any 4.5 version work just fine.
 
+Because CASA doesn't play well with Python, you'll either need a copy of checkvis.py in your own directory or you'll have to include the full path. Sorry :(
+
 type:
 
-    execfile('checkvis.py')
-
-(this may have to be in the same directory - how to get around that?)
+    execfile('/users/elastufk/Documents/Python/checkvis.py')
 
 You will be prompted to choose which plots to make.
