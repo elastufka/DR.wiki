@@ -122,6 +122,7 @@ Resulting output:
 Since list_imparameters.py is now mostly used to generate parameters for use in the script generator, the output and formatting of imaging_parameters.txt may not be super beautiful.
 
 ### Running the script generator:
+_Warning: this is still undergoing testing and not to be relied upon 100% for information during your project! Make sure to double-check everything with the OT._
 
 Start python or ipython
 
