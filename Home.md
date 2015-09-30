@@ -24,6 +24,19 @@ For programs that run in CASA, add these lines to your init.py:
 
 ### List of programs:
 
+**OT_info.py**
+**casa_stuff.py**
+**checkvis.py **
+**checkvis_pythonic.py**
+**comments.py **
+**get_asdmuid.py**
+**get_hierarchy_v3.py**
+**list_imparameters.py**
+**mypre_imaging.py **
+**project_info.py **
+**script_generator.py**
+**static_commands.py**
+
 ## How to Use:
 
 ### Pre imaging workflow:
@@ -73,6 +86,24 @@ For a manual reduction, the following will be produced:
 * README.header.txt file with most of the header fields filled out
 * Optional [not yet implemented] single run-through of the generated scripts and pdf of the visibilities
 
+### Generating a text file of useful information for imaging:
+
+In the top level of your reduction directory (eg. Reduce_00001), start python or ipython.
+
+type: 
+
+    import list_imparameters as li
+    
+    li.main('SB_name')
+
+Optional parameters include the project path, eg li.main('SB_name', '/lustre/naasc/elastufk/Reduce_00001'). Just like with the script generator, if the .aot file is not in the Reduce_00001 directory, you will be prompted to enter the full path and file name for it. Entering li.main() will prompt you for the SB name, project directory, and if necessary the OT file.
+
+Resulting output:
+
+    The file imaging_parameters.txt is now in /lustre/naasc/elastufk/Reduce_00001/sg_ouss_id/group_ouss_id/member_ouss_id/calibrated
+
+Since list_imparameters.py is now mostly used to generate parameters for use in the script generator, the output and formatting of imaging_parameters.txt may not be super beautiful.
+
 ### Running the script generator:
 
 Start python or ipython
@@ -88,7 +119,7 @@ The SB name should be exactly as it appears on your SCOPS or NADR ticket. The sc
 
 If the ALMA OT file (ex. 2013.1.00001.S_v1.aot) is not in the project directory (ex. Reduce_00001), you will be prompted to enter the complete path and file name of the .aot file. 
 
-If this is a manual calibration assignment, you may be prompted to enter the MOUS code, again exactly as it appears on the SCOPS or NADR ticket.
+If this is a manual calibration assignment, _only run the script generator after the ms.split.cal or calibrated.ms is in the Imaging/ directory_. You may be prompted to enter the MOUS code, again exactly as it appears on the SCOPS or NADR ticket.
 
 After running successfully (hopefully!), Python will output:
 
