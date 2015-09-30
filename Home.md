@@ -2,12 +2,12 @@ Welcome to the DR wiki!
 
 ## Contents:
 
-* [Python Setup](#Python-Setup)
+* [Python Setup](##Python-Setup)
 * List of programs
 * How to use
    * Pre-imaging
    * Script generator
-   * [Recreate weblog plots](#Recreating-weblog-plots)
+   * [Recreate weblog plots](###Recreating-weblog-plots)
 
 ### Python Setup:
 
