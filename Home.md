@@ -2,7 +2,7 @@ Welcome to the DR wiki!
 
 ## Contents:
 
-* Python Setup
+* [Python Setup](#Python Setup)
 * List of programs
 * How to use
    * Pre-imaging
