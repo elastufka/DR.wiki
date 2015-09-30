@@ -16,13 +16,6 @@ Welcome to the DR wiki! Please direct any questions or report any problems with 
 
     export PYTHONPATH=${PYTHONPATH}:/users/elastufk/Documents/Python/
 
-For programs that run in CASA, add these lines to your init.py:
-
-    sys.path.append("/users/elastufk/Documents/Python/DR/")
-    import script_generator as sg
-    import mypre_imaging as mp
-    import checkvis
-
 ### List of programs:
 
 **casa_stuff.py**
