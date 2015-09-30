@@ -7,7 +7,7 @@ Welcome to the DR wiki!
 * How to use
    * Pre-imaging
    * Script generator
-   * Recreate weblog plots
+   * [Recreate weblog plots](#Recreating weblog plots)
 
 ### Python Setup:
 
