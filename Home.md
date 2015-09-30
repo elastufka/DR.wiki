@@ -25,17 +25,40 @@ For programs that run in CASA, add these lines to your init.py:
 ### List of programs:
 
 **OT_info.py**
+Gets XML trees from OT, as well as some other information - which science goal, directory path and file name, etc. Used by the script generator, list_imparameters, and pre-imaging script.
+
 **casa_stuff.py**
+Program to be run by subprocess for the script generator. Runs listobs and au.pickCellSize().
+
 **checkvis.py **
+Used to recreate weblog plots.
+
 **checkvis_pythonic.py**
+An attempt at a more pythonic version of the checkvis script. CASA hates it.
+
 **comments.py **
+Stores the comments that are in the imaging script template. Used by the script generator.
+
 **get_asdmuid.py**
+Modification to get_hierarchy_v3.py, used to get all ASDMs associated with a MOUS. Part of my first attempt at a staging-for-visitors program.
+
 **get_hierarchy_v3.py**
+Piece of DRM code I borrowed, used to generate the old assignment emails.
+
 **list_imparameters.py**
+Generates a text file of useful parameters for imaging. Primarily used by the script generator.
+
 **mypre_imaging.py **
+Does the pre imaging workflow process for both imaging and manual calibration assignments, along with some other bells and whistles.
+
 **project_info.py **
+Gets information about an assignment. Used by the script generator, list_imparameters, and pre-imaging script.
+
 **script_generator.py**
+Generates a custom scriptForImaging.py for both imaging and manual assignments.
+
 **static_commands.py**
+Stores unchanging CASA commands used in the imaging script, eg. plotms, concat, clean.
 
 ## How to Use:
 
