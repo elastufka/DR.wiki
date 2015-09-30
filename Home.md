@@ -169,3 +169,5 @@ You will be prompted to choose which plots to make.
 In each directory you wish to clean, type this into a bash shell:
 
     /users/elastufk/Documents/Python/cleanup
+
+Or make a local copy or alias with a path name that's easier for you to remember.
