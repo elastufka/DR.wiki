@@ -9,6 +9,7 @@ Welcome to the DR wiki! Please direct any questions or report any problems with 
    * List imaging parameters
    * Script generator
    * Recreate weblog plots
+   * Clean up directories
 
 ### Python Setup:
 
@@ -26,6 +27,9 @@ Used to recreate weblog plots.
 
 **checkvis_pythonic.py**
 An attempt at a more pythonic version of the checkvis script. CASA hates it.
+
+**cleanup**
+Bash script to concat log files, remove .last files and core dumps, remove unnecessary backups
 
 **comments.py**
 Stores the comments that are in the imaging script template. Used by the script generator.
@@ -159,3 +163,9 @@ type:
     execfile('/users/elastufk/Documents/Python/checkvis.py')
 
 You will be prompted to choose which plots to make.
+
+## Clean up directories
+
+In each directory you wish to clean, type this into a bash shell:
+
+    /users/elastufk/Documents/Python/cleanup
