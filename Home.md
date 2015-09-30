@@ -1,4 +1,4 @@
-Welcome to the DR wiki!
+Welcome to the DR wiki! Please direct any questions or report any problems with the code to elastufk@nrao.edu
 
 ## Contents:
 
