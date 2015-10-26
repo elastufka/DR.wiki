@@ -93,7 +93,7 @@ You will be prompted to enter:
 	ASDMs: uid://A002/X98124f/X478d
 
 * location and name of the OT file (ex. /lustre/naasc/elastufk/2013.1.0009
-9.S_v2.aot)
+9.S_v2.aot). If you set the environment variable AOT, the program will check for this and use the location defined as the folder to search for .aot files.
 
 For an imaging project, the following will be produced:
 * Directory structure and all the data that belong there
