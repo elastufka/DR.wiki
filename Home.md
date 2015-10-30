@@ -9,6 +9,7 @@ Welcome to the DR wiki! Please direct any questions or report any problems with 
    * List imaging parameters
    * Script generator
    * Recreate weblog plots
+   * Write select comments from the script to the README
    * Clean up directories
 
 ### Python Setup:
@@ -149,6 +150,35 @@ After running successfully (hopefully!), Python will output:
     Reduce_00001/sg_ouss_id/group_ouss_id/member_ouss_id/calibrated
 
 Open up the script and let me know if anything needs to be fixed or was generated incorrectly!
+
+## Writing the README
+
+I hate writing the README. This searches scriptForImaging.py for relevant section headers and comments starting with #R. It writes relevant comments to the README, then replaces #R with just #, and also strips the instructions starting with #>>> at the same time.
+
+Some designated keywords will output certain sentences to the README. They are:
+    * FLAGREASON
+         ex: #R FLAGREASON atmospheric lines
+         prints "Select channels in the continuum were flagged due to atmospheric lines." to the README. The final comment left in the script will be # atmospheric lines
+    *QA2_SEMIPASS
+         ex: #R QA2_SEMIPASS
+         prints "This project was declared QA2 SEMIPASS, meaning that it did not meet the PI requested performance parameters but is being delivered anyway. The reason for the early delivery is [insert reason here]." This comment will be deleted from the final script. It's best to put this near the end of the script so it will be at the end of the README.
+    *DR_LIMITED
+         ex: #R DR_LIMITED
+         prints "The image is dynamic range limited , meaning that [whatever it means]." This comment will be deleted from the final script. It's best to put this near the end of the script so it will be at the end of the README.
+
+Comments including the word 'rms' will be treated as if they follow clean commands and have this format: #R 1000, rms .2 mJy
+   where the number is the number of clean iterations. 
+
+This should be executed either in your 'calibrated' or 'Imaging' directory, in python or ipython.
+
+Example usage:
+
+    import readme_comments as rc
+    rc.readme_comments()
+
+Example output:
+
+The data was calibrated using the pipeline version [insert version here]. Additional flagging was necessary because of [reason]. These flagging commands, in scriptForFluxCalibration.py, were executed before the rest of the imaging process. Select channels in the continuum were flagged due to  science spectral line. The image was made using 'briggs' weighting with a robustness of 0.5. The continuum image had a rms of .297 mJy after 1200 iterations clean iterations. Continuum image SNR 88, try selfcal. The continuum was bright enough to attempt self-calibration. The final image had a rms of.15 mJy after 1500 clean iterations. The CO_v_0_3_2 line was imaged with a velocity width of 200.0m/s. It had  a rms of 12.5 mJy after 100 clean iterations.The HCO__v_0_4_3 line was imaged with a velocity width of 200.0m/s. It had a rms of 14.1 mJy after no iterations clean iterations.
 
 ## Recreating weblog plots
 
