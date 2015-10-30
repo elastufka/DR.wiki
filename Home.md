@@ -53,6 +53,9 @@ Gets XML trees from OT, as well as some other information - which science goal, 
 **project_info.py**
 Gets information about an assignment. Used by the script generator, list_imparameters, and pre-imaging script.
 
+**readme_comments.py**
+Writes certain comments to the README based on section headers and comments starting with #R.
+
 **script_generator.py**
 Generates a custom scriptForImaging.py for both imaging and manual assignments.
 
