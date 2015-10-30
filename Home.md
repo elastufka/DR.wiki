@@ -156,13 +156,13 @@ Open up the script and let me know if anything needs to be fixed or was generate
 I hate writing the README. This searches scriptForImaging.py for relevant section headers and comments starting with #R. It writes relevant comments to the README, then replaces #R with just #, and also strips the instructions starting with #>>> at the same time.
 
 Some designated keywords will output certain sentences to the README. They are:
-    * FLAGREASON
+* FLAGREASON
          ex: #R FLAGREASON atmospheric lines
          prints "Select channels in the continuum were flagged due to atmospheric lines." to the README. The final comment left in the script will be # atmospheric lines
-    *QA2_SEMIPASS
+* QA2_SEMIPASS
          ex: #R QA2_SEMIPASS
          prints "This project was declared QA2 SEMIPASS, meaning that it did not meet the PI requested performance parameters but is being delivered anyway. The reason for the early delivery is [insert reason here]." This comment will be deleted from the final script. It's best to put this near the end of the script so it will be at the end of the README.
-    *DR_LIMITED
+* DR_LIMITED
          ex: #R DR_LIMITED
          prints "The image is dynamic range limited , meaning that [whatever it means]." This comment will be deleted from the final script. It's best to put this near the end of the script so it will be at the end of the README.
 
