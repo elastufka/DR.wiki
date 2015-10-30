@@ -151,6 +151,20 @@ After running successfully (hopefully!), Python will output:
 
 Open up the script and let me know if anything needs to be fixed or was generated incorrectly!
 
+## Recreating weblog plots
+
+This is especially useful if you're doing a manual calibration. Must have the *.ms.split.cal file in the current working directory.
+
+This script is run in CASA. CASA 4.4 has a bug where the plots will hang, so use a different version. 4.3.1, 4.2.2, and any 4.5 version work just fine.
+
+Because CASA doesn't play well with Python, you'll either need a copy of checkvis.py in your own directory or you'll have to include the full path. Sorry :(
+
+type:
+
+    execfile('/users/elastufk/Documents/Python/checkvis.py')
+
+You will be prompted to choose which plots to make.
+
 ## Writing the README
 
 I hate writing the README. This searches scriptForImaging.py for relevant section headers and comments starting with #R. It writes relevant comments to the README, then replaces #R with just #, and also strips the instructions starting with #>>> at the same time.
@@ -184,21 +198,7 @@ Things to note: The script will be read top to bottom, so comments will appear i
 
 Unfortunately, you will still need to edit the README after you run the script, if only to make it more readable.
 
-Coming soon .... printing out beam sizes for each image so you don't have to do that either.
-
-## Recreating weblog plots
-
-This is especially useful if you're doing a manual calibration. Must have the *.ms.split.cal file in the current working directory.
-
-This script is run in CASA. CASA 4.4 has a bug where the plots will hang, so use a different version. 4.3.1, 4.2.2, and any 4.5 version work just fine.
-
-Because CASA doesn't play well with Python, you'll either need a copy of checkvis.py in your own directory or you'll have to include the full path. Sorry :(
-
-type:
-
-    execfile('/users/elastufk/Documents/Python/checkvis.py')
-
-You will be prompted to choose which plots to make.
+Coming soon .... printing out beam sizes for each image so you don't have to do that either. Although that will unfortunately mean running things in CASA.
 
 ## Clean up directories
 
