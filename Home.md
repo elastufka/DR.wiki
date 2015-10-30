@@ -132,6 +132,8 @@ Since list_imparameters.py is now mostly used to generate parameters for use in 
 ### Running the script generator:
 _Warning: this is still undergoing testing and not to be relied upon 100% for information during your project! Make sure to double-check everything with the OT._
 
+CASA version is at https://github.com/elastufka/Script-Generator/tree/CASA . It works (finally) and is faster.
+
 Start python or ipython
 
 type: 
