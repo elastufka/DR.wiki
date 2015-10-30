@@ -197,7 +197,10 @@ Example output:
 
 _The data was calibrated using the pipeline version [insert version here]. Additional flagging was necessary because of [reason]. These flagging commands, in scriptForFluxCalibration.py, were executed before the rest of the imaging process. Select channels in the continuum were flagged due to  science spectral line. The image was made using 'briggs' weighting with a robustness of 0.5. The continuum image had a rms of .297 mJy after 1200 iterations clean iterations. Continuum image SNR 88, try selfcal. The continuum was bright enough to attempt self-calibration. The final image had a rms of.15 mJy after 1500 clean iterations. The CO_v_0_3_2 line was imaged with a velocity width of 200.0m/s. It had  a rms of 12.5 mJy after 100 clean iterations.The HCO__v_0_4_3 line was imaged with a velocity width of 200.0m/s. It had a rms of 14.1 mJy after no iterations clean iterations._
 
-Things to note: The script will be read top to bottom, so comments will appear in the order in which they apper. That's why addding '#R Continuum image SNR 88, try selfcal' after the continuum clean() command inserts that sentence between the continuum rms and the default 'selfcal section was present' sentence. Also, the comment '#R no iterations, rms 14.1 mJy' gets turned into _It had a rms of 14.1 mJy after no iterations clean iterations._ because the code is expecting a number there. 
+Things to note: 
+* The script will be read top to bottom, so comments will appear in the order in which they apper. That's why addding '#R Continuum image SNR 88, try selfcal' after the continuum clean() command inserts that sentence between the continuum rms and the default 'selfcal section was present' sentence. 
+* The comment '#R no iterations, rms 14.1 mJy' gets turned into _It had a rms of 14.1 mJy after no iterations clean iterations._ because the code is expecting a number there. 
+* This works best with scripts generated using the script generator. These have the velocity parameters start, nchan, width, etc above each line image command. 
 
 Unfortunately, you will still need to edit the README after you run the script, if only to make it more readable.
 
