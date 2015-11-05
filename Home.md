@@ -134,12 +134,12 @@ _Warning: this is still undergoing testing and not to be relied upon 100% for in
 
 CASA version is at https://github.com/elastufka/Script-Generator/tree/CASA . It works (finally) and is faster.
 
-Start python or ipython
+Start python or ipython. Go to the directory where you are doing your data reduction, ex. /lustre/naasc/elastutfk/Reduce_00001 or /lustre/naasc/elastufk/2013.1.00001.blah.blah-analysis
 
 type: 
 
     import script_generator as sg
-    sg.generate('SB_Name')
+    sg.generate('name_of_your_SB')
 
 The SB name should be exactly as it appears on your SCOPS or NADR ticket. The script will search for your data directory structure beginning in the present working directory. Optional arguments include the reduction directory, eg sg.generate('NGC6357__a_03_7M','/lustre/naasc/elastufk/Reduce_00001') . The directory is the top level of where your ms's are stored - for imaging, the folder above sg_ouss_id/ and for manual calibration, the folder above Imaging/ , Combination/, and Calibrated_XXX . If you want to turn off the comments to the data reducer, use 
 
