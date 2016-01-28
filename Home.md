@@ -60,6 +60,9 @@ Writes certain comments to the README based on section headers and comments star
 **script_generator.py**
 Generates a custom scriptForImaging.py for both imaging and manual assignments.
 
+**staging.py**
+Copies and untars tar files from cycleN_release folders, downloads ASDMs, runs scriptForPI, and (soon) changes permissions
+
 **static_commands.py**
 Stores unchanging CASA commands used in the imaging script, eg. plotms, concat, clean.
 
