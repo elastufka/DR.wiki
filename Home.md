@@ -11,6 +11,7 @@ Welcome to the DR wiki! Please direct any questions or report any problems with 
    * Recreate weblog plots
    * Write select comments from the script to the README
    * Clean up directories
+   * NEW! Staging data for visitors
 
 ### Python Setup:
 
@@ -215,3 +216,14 @@ In each directory you wish to clean, type this into a bash shell:
     /users/elastufk/Documents/Python/cleanup
 
 Or make a local copy or alias with a path name that's easier for you to remember.
+
+## Staging data for visitors
+
+Wherever you want on a cvpost node:
+
+    import staging
+    staging.staging('your_project_number', 'observer_account_name')
+
+ex: staging.staging('2013.1.00229.S', 'cv-8708')
+
+This will download all the ASDMs associated with the processed MOUSs of the project and run scriptForPI on them. It will also get the relevant tar files and untar them. A future version will also change the permissions on the directories. 
