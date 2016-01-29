@@ -61,7 +61,7 @@ Writes certain comments to the README based on section headers and comments star
 Generates a custom scriptForImaging.py for both imaging and manual assignments.
 
 **staging.py**
-Copies and untars tar files from cycleN_release folders, downloads ASDMs, runs scriptForPI, and (soon) changes permissions
+Copies and untars tar files from cycleN_release folders, downloads ASDMs, runs scriptForPI, and changes permissions
 
 **static_commands.py**
 Stores unchanging CASA commands used in the imaging script, eg. plotms, concat, clean.
@@ -229,4 +229,4 @@ Wherever you want on a cvpost node:
 
 ex: staging.staging('2013.1.00229.S', 'cv-8708')
 
-This will download all the ASDMs associated with the processed MOUSs of the project and run scriptForPI on them. It will also get the relevant tar files and untar them. A future version will also change the permissions on the directories. 
+This will get the relevant tar files from the cycleN_release folders and untar them, download all the ASDMs associated with the processed MOUSs' of the project and run scriptForPI on them. It will also change the permissions on the directories. 
