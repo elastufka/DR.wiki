@@ -5,7 +5,7 @@ Welcome to the DR wiki! Please direct any questions or report any problems with 
 * Python Setup
 * List of programs
 * How to use
-   * Pre-imaging
+   * Pre-imaging (NEW lbc=True option)
    * List imaging parameters
    * Script generator
    * Recreate weblog plots
@@ -113,6 +113,7 @@ For a manual reduction, the following will be produced:
 * Directory structure and all the data that belong there
 * Calibration scripts for each ms
 * README.header.txt file with most of the header fields filled out
+* use lbc=True option to generate the calibration script with lbc=True
 * Optional [not yet implemented] single run-through of the generated scripts and pdf of the visibilities
 
 ### Generating a text file of useful information for imaging:
